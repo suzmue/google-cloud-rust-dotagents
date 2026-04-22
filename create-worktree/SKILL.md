@@ -23,7 +23,7 @@ Follow these steps when asked to create a worktree:
 
 3.  **Determine Paths**:
     - Let `ABS_PATH` be the absolute path of the new worktree.
-    - Let `MAIN_REPO` be the path to the main repository (e.g., `/usr/local/google/home/suzmue/google-cloud-rust`).
+    - Let `MAIN_REPO` be the path to the main repository.
 
 4.  **Copy Skills Directory**:
     - Copy the directory `MAIN_REPO/.agents` to `ABS_PATH/`.
